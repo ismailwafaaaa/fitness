@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Daily Discipline</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="hero">
+        <p class="eyebrow">DAILY DISCIPLINE SYSTEM</p>
+        <h1>Build the day.<br /><span>Own the life.</span></h1>
+        <div class="live-panel">
+          <div><span id="live-date">Loading date</span><strong id="live-clock">00:00:00</strong></div>
+          <div class="day-count"><span>TODAY'S PROGRESS</span><strong id="progress-number">0%</strong></div>
+        </div>
+        <div class="progress-track" aria-label="Daily progress"><span id="progress-bar"></span></div>
+      </header>
+
+      <section class="quote"><span>✦</span> Small actions, repeated daily, become an extraordinary life.</section>
+
+      <section class="routine-grid" aria-label="Daily routine">
+        <article class="routine-card prayer-card">
+          <div class="card-heading"><span class="card-number">01</span><h2>Prayer</h2></div>
+          <p class="card-note">Mark each prayer after completing it.</p>
+          <div class="task-list">
+            <label class="task"><input type="checkbox" data-task="fajr" /><span class="custom-check"></span><span>Fajr <small>5:00 AM</small></span></label>
+            <label class="task"><input type="checkbox" data-task="zhuhr" /><span class="custom-check"></span><span>Zhuhr <small>Prayer time</small></span></label>
+            <label class="task"><input type="checkbox" data-task="asr" /><span class="custom-check"></span><span>Asr <small>Prayer time</small></span></label>
+            <label class="task"><input type="checkbox" data-task="maghrib" /><span class="custom-check"></span><span>Maghrib <small>Prayer time</small></span></label>
+            <label class="task"><input type="checkbox" data-task="isha" /><span class="custom-check"></span><span>Isha <small>9:30 PM</small></span></label>
+          </div>
+        </article>
+
+        <article class="routine-card">
+          <div class="card-heading"><span class="card-number">02</span><h2>Focus</h2></div>
+          <p class="card-note">Your education and future skills.</p>
+          <div class="task-list">
+            <label class="task"><input type="checkbox" data-task="morning-study" /><span class="custom-check"></span><span>Morning study <small>5:15–6:15 AM</small></span></label>
+            <label class="task"><input type="checkbox" data-task="college" /><span class="custom-check"></span><span>College <small>9:00 AM–4:00 PM</small></span></label>
+            <label class="task"><input type="checkbox" data-task="coding" /><span class="custom-check"></span><span>Coding <small>8:00–9:00 PM</small></span></label>
+          </div>
+        </article>
+
+        <article class="routine-card">
+          <div class="card-heading"><span class="card-number">03</span><h2>Body & rest</h2></div>
+          <p class="card-note">A strong body supports a sharp mind.</p>
+          <div class="task-list">
+            <label class="task"><input type="checkbox" data-task="gym" /><span class="custom-check"></span><span>Gym <small>4:30–6:30 PM</small></span></label>
+            <label class="task"><input type="checkbox" data-task="dinner" /><span class="custom-check"></span><span>Dinner + shower <small>After gym</small></span></label>
+            <label class="task"><input type="checkbox" data-task="sleep" /><span class="custom-check"></span><span>7 hours sleep <small>10:00 PM–5:00 AM</small></span></label>
+          </div>
+        </article>
+      </section>
+
+      <footer><span id="status-message">Start with one task.</span><button id="reset-button" type="button">Reset today</button></footer>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
